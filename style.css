@@ -52,10 +52,10 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
 /* At the end the winner stays in the picture beside the card. */
 [data-screen=result] #panel { justify-content: flex-start; padding-left: max(var(--sl), calc(44 * var(--u)), 14px); background: linear-gradient(90deg, rgba(29, 18, 11, .72), rgba(29, 18, 11, .4) 42%, rgba(29, 18, 11, 0) 70%) } [data-screen=result] .card { width: min(100%, max(calc(430 * var(--u)), 270px)) }
 [data-screen=result] #hud, [data-screen=result] #pad { visibility: hidden }
-/* A phone held upright: he stands above, everything to press is below, near the thumbs. */
+/* A tall window on a PC: he stands above, everything to press is below. A phone is always sideways. */
 @media (max-aspect-ratio: 4/5) {
-	#menu:not([hidden]) { display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding: max(var(--st), 18px) 16px max(var(--sb), 18px); background: linear-gradient(0deg, rgba(26, 17, 12, .92) 30%, rgba(26, 17, 12, 0) 58%), linear-gradient(180deg, rgba(26, 17, 12, .9) 5%, rgba(26, 17, 12, 0) 15%) }
-	#menu .left { position: static; transform: none; width: auto; order: 3; gap: 10px } #menu h1 { position: absolute; top: max(var(--st), 18px); left: 16px; right: 16px; text-align: center; font-size: min(12vw, 72px); margin: 0 } #menu h1 br { display: none }
-	.who { position: static; transform: none; width: auto; order: 1; background: none; border: 0; padding: 0; text-align: center } .who h2 { font-size: min(7vw, 40px); margin-bottom: 2px } .who p b { display: inline; margin-right: .5em } #bars { display: none }
-	#faces { position: static; order: 2; justify-content: center; gap: 8px; padding: 6px 0 2px }
+	:root:not(.turned) #menu:not([hidden]) { display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding: max(var(--st), 18px) 16px max(var(--sb), 18px); background: linear-gradient(0deg, rgba(26, 17, 12, .92) 30%, rgba(26, 17, 12, 0) 58%), linear-gradient(180deg, rgba(26, 17, 12, .9) 5%, rgba(26, 17, 12, 0) 15%) }
+	:root:not(.turned) #menu .left { position: static; transform: none; width: auto; order: 3; gap: 10px } :root:not(.turned) #menu h1 { position: absolute; top: max(var(--st), 18px); left: 16px; right: 16px; text-align: center; font-size: min(12vw, 72px); margin: 0 } :root:not(.turned) #menu h1 br { display: none }
+	:root:not(.turned) .who { position: static; transform: none; width: auto; order: 1; background: none; border: 0; padding: 0; text-align: center } :root:not(.turned) .who h2 { font-size: min(7vw, 40px); margin-bottom: 2px } :root:not(.turned) .who p b { display: inline; margin-right: .5em } :root:not(.turned) #bars { display: none }
+	:root:not(.turned) #faces { position: static; order: 2; justify-content: center; gap: 8px; padding: 6px 0 2px }
 }
